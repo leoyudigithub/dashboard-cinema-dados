@@ -79,7 +79,7 @@ O projeto foi desenvolvido utilizando as seguintes ferramentas, linguagens e bib
 
 ```bash
 # Clone este repositório
-git clone https://github.com/leoyudigithub/dashboard-cinema-dados/tree/main
+git clone https://github.com/leoyudigithub/dashboard-cinema-dados.git
 
 # Entre no diretório
 cd ./dashboard-cinema-dados
