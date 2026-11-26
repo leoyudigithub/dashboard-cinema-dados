@@ -79,16 +79,16 @@ O projeto foi desenvolvido utilizando as seguintes ferramentas, linguagens e bib
 
 ```bash
 # Clone este repositório
-git clone [https://github.com/seu-usuario/nome-do-repositorio.git](https://github.com/seu-usuario/nome-do-repositorio.git)
+git clone https://github.com/leoyudigithub/dashboard-cinema-dados/tree/main
 
 # Entre no diretório
-cd nome-do-repositorio
+cd ./dashboard-cinema-dados
 
 # Instale as dependências
 pip install -r requirements.txt
 
 # (Opcional) Execute a extração inicial para gerar o filmes_tmdb.csv
-python extracao.py
+python obterDados.py
 
 # Execute o dashboard
-streamlit run app.py
+python -m streamlit run dashboard.py

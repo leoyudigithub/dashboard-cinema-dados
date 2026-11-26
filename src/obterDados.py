@@ -130,7 +130,7 @@ def extrair_e_salvar():
   lista_para_tabela = []
   ids_vistos = set()
 
-  #Quantidade de paginas de filmes globais e filmes brasileiros
+  #Quantidade de paginas de filmes globais e filmes brasileiros (utilizadas no projeto: 200 e 75)
   buscas = [(p, None) for p in range(1, 11)] + [(p, "BR") for p in range(1, 6)]
 
   for pagina, pais_filtro in buscas:
