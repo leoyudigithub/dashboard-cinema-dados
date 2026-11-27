@@ -13,6 +13,8 @@ Este projeto consiste no desenvolvimento de uma pesquisa e **Dashboard de Análi
   <em>Clique na imagem acima para assistir à apresentação do projeto no YouTube.</em>
 </p>
 
+---
+
 ### Justificativa da Escolha
 A indústria do cinema movimenta bilhões de dólares anualmente, operando em uma dinâmica complexa onde grandes orçamentos nem sempre garantem rentabilidade ou aclamação do público. Além disso, há uma forte assimetria no mercado global: enquanto Hollywood domina as bilheterias mundiais, indústrias regionais e emergentes, como o cinema brasileiro, enfrentam diversos desafios de distribuição e econômicos. A equipe escolheu este tema para investigar empiricamente como o investimento financeiro se traduz em retorno econômico e aprovação do público, além de traçar um raio-X comparativo do posicionamento do Brasil frente a outros países produtores.
 
