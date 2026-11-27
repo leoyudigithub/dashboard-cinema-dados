@@ -3,6 +3,16 @@
 ## 🎬 Sobre o Projeto
 Este projeto consiste no desenvolvimento de uma pesquisa e **Dashboard de Análise de Dados** focado na dimensão econômica e na recepção da indústria cinematográfica global, com destaque comparativo para o cinema brasileiro.
 
+## 🎥 Vídeo de Apresentação do Projeto
+
+<p>
+  <a href="https://www.youtube.com/watch?v=ID_DO_VIDEO" target="_blank">
+    <img src="https://img.youtube.com/vi/ID_DO_VIDEO/maxresdefault.jpg" alt="Vídeo de Apresentação do Projeto" width="600">
+  </a>
+  <br>
+  <em>Clique na imagem acima para assistir à apresentação do projeto no YouTube.</em>
+</p>
+
 ### Justificativa da Escolha
 A indústria do cinema movimenta bilhões de dólares anualmente, operando em uma dinâmica complexa onde grandes orçamentos nem sempre garantem rentabilidade ou aclamação do público. Além disso, há uma forte assimetria no mercado global: enquanto Hollywood domina as bilheterias mundiais, indústrias regionais e emergentes, como o cinema brasileiro, enfrentam diversos desafios de distribuição e econômicos. A equipe escolheu este tema para investigar empiricamente como o investimento financeiro se traduz em retorno econômico e aprovação do público, além de traçar um raio-X comparativo do posicionamento do Brasil frente a outros países produtores.
 
@@ -75,11 +85,36 @@ O projeto foi desenvolvido utilizando as seguintes ferramentas, linguagens e bib
 
 ---
 
+## 🖥️ Demonstração do Dashboard
+
+### 1. Visão Geral, KPIs e Desempenho por Orçamento e Gênero
+<p>
+  <img src="assets/Streamlit-1.png" alt="Visão Geral do Dashboard" width="850">
+  <br>
+  <em>Painel principal com os indicadores agregados (total de filmes analisados, orçamento médio, bilheteria média e ROI mediano), barra lateral de filtros interativos e os dois primeiros gráficos comparando o retorno sobre o investimento (ROI) por faixa de orçamento e pelos 10 gêneros mais rentáveis.</em>
+</p>
+
+### 2. Avaliação do Público e Comparativo Internacional (Destaque Brasil)
+<p>
+  <img src="assets/Streamlit-2.png" alt="Gráficos de Análise" width="850">
+  <br>
+  <em>Análise da nota média atribuída pelo público em cada faixa de orçamento (Gráfico 3) e o comparativo de ROI mediano por país de origem (Gráfico 4), destacando o posicionamento do cinema brasileiro em verde frente aos demais mercados produtores.</em>
+</p>
+
+### 3. Análise de Dispersão e Base de Dados Detalhada
+<p>
+  <img src="assets/Streamlit-3.png" alt="Dispersão e Tabela" width="850">
+  <br>
+  <em>Gráficos de dispersão com linha de tendência relacionando orçamento com nota do público (Gráfico 5) e popularidade com bilheteria (Gráfico 6) — ajustáveis pelos controles de escala da barra lateral — seguidos da tabela interativa expansível com os dados financeiros formatados.</em>
+</p>
+
+---
+
 ## 🚀 Como Executar o Projeto
 
 ```bash
 # Clone este repositório
-git clone [https://github.com/leoyudigithub/dashboard-cinema-dados.git](https://github.com/leoyudigithub/dashboard-cinema-dados.git)
+git clone https://github.com/leoyudigithub/dashboard-cinema-dados.git
 
 # Entre no diretório
 cd ./dashboard-cinema-dados

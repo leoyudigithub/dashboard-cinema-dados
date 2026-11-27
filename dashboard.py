@@ -126,7 +126,7 @@ with col1:
           xy=(barra.get_x() + barra.get_width() / 2, altura),
           xytext=(0, 3),
           textcoords="offset points",
-          ha="center",
+          ha="center",  
           fontweight="bold",
       )
   st.pyplot(fig1)
